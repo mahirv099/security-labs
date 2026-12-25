@@ -18,6 +18,19 @@ kind of planning documents an organisation actually runs on.
   SP 800-61 lifecycle. The kind of document a security team keeps on the
   shelf and runs when something goes wrong.
 
+- **[Software supply chain risk: SolarWinds and Log4j](supply-chain-attacks-solarwinds-log4j.md)**
+  — how two public incidents compromised organizations through trusted
+  software, and the governance controls (SBOM, asset visibility, patch
+  agility, Zero Trust) that address them.
+
+- **[Incident Response, BCP, and DRP](incident-response-bcp-drp.md)** — how
+  the three plans differ, how they work together during an incident, and the
+  RTO/RPO numbers that drive recovery.
+
+- **[Endpoint, host, and cloud security strategy](endpoint-host-cloud-strategy.md)**
+  — a layered protection strategy for a mobile, cloud-first workforce where
+  the endpoint and the identity are the perimeter.
+
 ## The point
 
 Technical skill stops attacks; governance decides whether an organisation
