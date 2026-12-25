@@ -1,0 +1,11 @@
+# Articles
+
+Short technical write-ups on topics I studied and presented on, in my own
+words. Not coursework — general explainers aimed at being accurate and
+useful, the way good security writing online is.
+
+- [Biometric authentication](biometric-authentication.md) — how it works, where it fits, and where it fails
+- [Zero Trust Architecture](zero-trust-architecture.md) — what "never trust, always verify" means in practice
+- [Authentication factors and MFA](authentication-and-mfa.md) — factors, MFA types, and why phishing-resistant matters
+
+**Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)

@@ -2,7 +2,7 @@
 
 Hands-on lab work from my cybersecurity studies, grouped by topic. These are my own write-ups of what I built and tested and the skills behind each, not assignment answers. Each folder has its own README.
 
-The bigger standalone projects live in their own repositories: the [ELK SIEM capstone](https://github.com/mahirv099/cyt300-elk-siem), [IoT security monitoring](https://github.com/mahirv099/iot-security-monitoring), [penetration testing](https://github.com/mahirv099/penetration-testing), [digital forensics](https://github.com/mahirv099/digital-forensics-case-studies), [mobile app security](https://github.com/mahirv099/mobile-app-security), [SectopRAT threat investigation](https://github.com/mahirv099/sectoprat-threat-investigation), [Windows event-log tamper detection](https://github.com/mahirv099/windows-eventlog-tamper-detection), [GeoCheck](https://github.com/mahirv099/geocheck-location-spoofing) and the [network attack classifier](https://github.com/mahirv099/network-attack-classifier).
+The bigger standalone projects live in their own repositories: the [ELK SIEM capstone](https://github.com/mahirv099/clinic-siem-elk), [IoT security monitoring](https://github.com/mahirv099/iot-security-monitoring), [penetration testing](https://github.com/mahirv099/penetration-testing), [digital forensics](https://github.com/mahirv099/digital-forensics-case-studies), [mobile app security](https://github.com/mahirv099/mobile-app-security), [SectopRAT threat investigation](https://github.com/mahirv099/sectoprat-threat-investigation), [Windows event-log tamper detection](https://github.com/mahirv099/windows-eventlog-tamper-detection), [GeoCheck](https://github.com/mahirv099/geocheck-location-spoofing) and the [network attack classifier](https://github.com/mahirv099/network-attack-classifier).
 
 ## Topics
 
@@ -15,6 +15,7 @@ The bigger standalone projects live in their own repositories: the [ELK SIEM cap
 | [governance](governance/) | Ransomware breach case study (NIST CSF, MITRE ATT&CK, Zero Trust) and an incident response plan template |
 | [access-control](access-control/) | AAA on Cisco with RADIUS/TACACS+, local fallback, and the DAC/MAC/RBAC/ABAC models |
 | [data-analytics](data-analytics/) | Log processing with Hadoop and Spark, pandas wrangling, and a reusable [security-log cleaner](data-analytics/security-log-cleaning.md) |
+| [articles](articles/) | Short technical articles: biometric authentication, Zero Trust, MFA & authentication factors |
 
 **Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)
 
