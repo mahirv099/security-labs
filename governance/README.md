@@ -1,0 +1,35 @@
+# Security governance and incident response
+
+The policy and governance side of security work: analysing how a major
+breach happened and what frameworks would have stopped it, and writing the
+kind of planning documents an organisation actually runs on.
+
+## What's here
+
+- **[Ransomware breach case study](ransomware-breach-case-study.md)** — a
+  full analysis of the 2024 Change Healthcare / ALPHV ransomware incident:
+  attack timeline, MITRE ATT&CK and Cyber Kill Chain mapping, the
+  technical and governance failures behind it, and how NIST CSF 2.0, Zero
+  Trust and supply-chain risk management would have changed the outcome.
+  Built from public reporting and government sources (all cited).
+
+- **[Incident Response Plan (template)](incident-response-plan.md)** — a
+  general-purpose IRP for a fictional company, structured on the NIST
+  SP 800-61 lifecycle. The kind of document a security team keeps on the
+  shelf and runs when something goes wrong.
+
+## The point
+
+Technical skill stops attacks; governance decides whether an organisation
+survives one. These two pieces are the two halves of that: reading a real
+failure and knowing the frameworks cold, and being able to write the plan
+that turns those frameworks into something a team can follow at 3am.
+
+## Frameworks and concepts
+
+NIST Cybersecurity Framework 2.0 · NIST SP 800-61 (incident handling) ·
+NIST SP 800-207 (Zero Trust) · MITRE ATT&CK · Cyber Kill Chain ·
+Defense-in-Depth · Cyber Supply Chain Risk Management (C-SCRM) · HIPAA
+Security Rule.
+
+**Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)

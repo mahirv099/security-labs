@@ -12,6 +12,7 @@ The bigger standalone projects live in their own repositories: the [ELK SIEM cap
 | [threat-intelligence](threat-intelligence/) | OTX reputation data, MITRE ATT&CK Navigator, YARA, VERIS, STIX, IOC extraction |
 | [cryptography-and-pki](cryptography-and-pki/) | OpenSSL, PKI and digital certificates, PGP key pairs and digital signatures |
 | [network-security](network-security/) | Packet capture and ARP spoofing, Nmap, NIC bonding, Windows hardening |
+| [governance](governance/) | Ransomware breach case study (NIST CSF, MITRE ATT&CK, Zero Trust) and an incident response plan template |
 | [access-control](access-control/) | AAA on Cisco with RADIUS/TACACS+, local fallback, and the DAC/MAC/RBAC/ABAC models |
 | [data-analytics](data-analytics/) | Log processing with Hadoop and Spark, pandas wrangling, and a reusable [security-log cleaner](data-analytics/security-log-cleaning.md) |
 
