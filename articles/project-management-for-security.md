@@ -5,7 +5,7 @@ feature, a compliance program — and projects fail for management reasons as
 often as technical ones: unclear scope, bad estimates, security bolted on at
 the end. These are the project-management fundamentals I worked through and
 then applied as the lead on a real team build (my
-[ELK SIEM capstone](https://github.com/mahirv099/cyt300-elk-siem)).
+[ELK SIEM capstone](https://github.com/mahirv099/clinic-siem-elk)).
 
 ## Start with a charter: scope before building
 
