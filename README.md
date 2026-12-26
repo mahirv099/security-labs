@@ -15,7 +15,7 @@ The bigger standalone projects live in their own repositories: the [ELK SIEM cap
 | [governance](governance/) | Breach, supply-chain & social-engineering case studies; incident response (incl. cloud/multi-tenant) + communication plans; IR/BCP/DRP; endpoint/host/cloud strategy |
 | [access-control](access-control/) | AAA on Cisco with RADIUS/TACACS+, local fallback, and the DAC/MAC/RBAC/ABAC models |
 | [data-analytics](data-analytics/) | Log processing with Hadoop and Spark, pandas wrangling, and a reusable [security-log cleaner](data-analytics/security-log-cleaning.md) |
-| [articles](articles/) | Short articles: biometric authentication, Zero Trust, MFA & authentication factors, project management for security |
+| [articles](articles/) | Short articles: biometric authentication, Zero Trust, MFA & authentication factors, project management, governance & access control |
 
 **Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)
 

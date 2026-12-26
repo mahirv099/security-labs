@@ -8,5 +8,6 @@ useful, the way good security writing online is.
 - [Zero Trust Architecture](zero-trust-architecture.md) — what "never trust, always verify" means in practice
 - [Authentication factors and MFA](authentication-and-mfa.md) — factors, MFA types, and why phishing-resistant matters
 - [Project management for security projects](project-management-for-security.md) — charters, cost estimation, security-in-planning, and lessons learned
+- [Governance and access control](governance-and-access-control.md) — how governance and risk management (NIST CSF 2.0) decide who gets access, with metrics and a real case
 
 **Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)
