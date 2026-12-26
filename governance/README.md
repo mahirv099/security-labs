@@ -18,14 +18,19 @@ kind of planning documents an organisation actually runs on.
   SP 800-61 lifecycle. The kind of document a security team keeps on the
   shelf and runs when something goes wrong.
 
-- **[Software supply chain risk: SolarWinds and Log4j](supply-chain-attacks-solarwinds-log4j.md)**
-  — how two public incidents compromised organizations through trusted
+- **[Software supply chain risk: SolarWinds, Log4j, and MOVEit](supply-chain-attacks-solarwinds-log4j.md)**
+  — how three public incidents compromised organizations through trusted
   software, and the governance controls (SBOM, asset visibility, patch
   agility, Zero Trust) that address them.
 
 - **[Incident Response, BCP, and DRP](incident-response-bcp-drp.md)** — how
   the three plans differ, how they work together during an incident, and the
   RTO/RPO numbers that drive recovery.
+
+- **[Incident communication plan](incident-communication-plan.md)** — the
+  communication side of a breach: who you tell, what you say, and when,
+  across the before / during / after phases, including regulators and
+  litigation.
 
 - **[Endpoint, host, and cloud security strategy](endpoint-host-cloud-strategy.md)**
   — a layered protection strategy for a mobile, cloud-first workforce where

@@ -1,11 +1,12 @@
-# Software supply chain risk: SolarWinds and Log4j
+# Software supply chain risk: SolarWinds, Log4j, and MOVEit
 
-Two incidents a year apart made the same point: you can do everything right
-inside your own walls and still be compromised through software you trusted.
-SolarWinds was a poisoned vendor update; Log4j was a flaw in an open-source
-library buried inside thousands of products. Both are supply chain attacks,
-and both are governance problems as much as technical ones. Built from
-public reporting.
+Three incidents over three years made the same point: you can do everything
+right inside your own walls and still be compromised through software you
+trusted. SolarWinds was a poisoned vendor update; Log4j was a flaw in an
+open-source library buried inside thousands of products; MOVEit was a
+zero-day in a file-transfer tool exploited to breach thousands of
+organizations at once. All three are supply chain attacks, and all are
+governance problems as much as technical ones. Built from public reporting.
 
 ## SolarWinds (2020) — a poisoned update
 
@@ -48,7 +49,27 @@ search box or chat field and have the server log, and execute.
 **Lesson:** you can't manage what you can't see. The core failure was
 visibility — not knowing where the vulnerable code even ran.
 
-## What the two have in common — the governance takeaways
+## MOVEit (2023) — a zero-day in file-transfer software
+
+MOVEit Transfer is managed file-transfer software used by enterprises and
+governments to move sensitive data. In mid-2023 the Cl0p ransomware group
+exploited a zero-day SQL-injection vulnerability (CVE-2023-34362) in MOVEit
+to steal data directly from the systems of organizations running it.
+
+- **Mass exploitation:** rather than ransom each victim's systems, the group
+  used one flaw in one widely-used product to exfiltrate data from thousands
+  of organizations — the breach count ran into the thousands of
+  organizations and tens of millions of individuals, including firms that
+  were hit only because *their* vendors used MOVEit (fourth-party exposure).
+- **The pattern again:** a single trusted product, deeply embedded in data
+  workflows, became one flaw that exposed everyone downstream — the same
+  shape as SolarWinds and Log4j.
+
+**Lesson:** your exposure isn't just your own software — it's your vendors'
+software, and theirs. You need to know which third parties handle your data
+and what they run.
+
+## What they have in common — the governance takeaways
 
 - **Perimeter defense isn't enough.** Both threats arrived through trusted,
   certified software. Firewalls don't stop a poisoned update or a flaw in a
