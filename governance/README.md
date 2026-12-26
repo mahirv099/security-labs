@@ -32,6 +32,15 @@ kind of planning documents an organisation actually runs on.
   across the before / during / after phases, including regulators and
   litigation.
 
+- **[Social engineering breach: Robinhood (2021)](social-engineering-breach-robinhood.md)**
+  — how strong technical security was bypassed by vishing a support
+  employee, and the controls (least privilege, verification, awareness
+  training) that address the human attack surface.
+
+- **[Incident response for a multi-tenant cloud platform](cloud-incident-response.md)**
+  — how cloud IR differs: shared responsibility, tenant isolation, evidence
+  capture in ephemeral environments, and notification across many tenants.
+
 - **[Endpoint, host, and cloud security strategy](endpoint-host-cloud-strategy.md)**
   — a layered protection strategy for a mobile, cloud-first workforce where
   the endpoint and the identity are the perimeter.
