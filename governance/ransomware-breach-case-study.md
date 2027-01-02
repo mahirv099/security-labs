@@ -28,8 +28,9 @@ acquisition security debt, and the economics of extortion.
 | Apr | The affiliate, cut out of the payout in an ALPHV "exit scam," re-extorts via RansomHub using the same stolen data. |
 
 The breach exposed records of roughly **190 million people** — the largest
-healthcare data breach in U.S. history — and total costs exceeded
-**$2.4 billion**.
+healthcare data breach in U.S. history — and cost UnitedHealth about
+**$3 billion** in 2024 alone ($2.2B in direct response costs plus $867M in
+business disruption, per its FY2024 10-K).
 
 ## Mapping the attack
 
@@ -93,7 +94,7 @@ point of failure.
 ## Takeaways
 
 1. **The cheapest control prevents the most expensive outcome.** MFA on
-   one portal would likely have stopped a $2.4B incident.
+   one portal would likely have stopped a multi-billion-dollar incident.
 2. **Mergers inherit risk, not just assets.** Legacy systems need auditing
    and remediation *before* they join the production network.
 3. **Backups you can reach from production aren't backups.** Air-gapped,
